@@ -1,0 +1,11 @@
+{
+  "name": "ai-history-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" },
+  "dependencies": { 
+    "telegraf": "^4.12.0", 
+    "axios": "^1.4.0", 
+    "express": "^4.18.2" 
+  }
+}
